@@ -1,0 +1,45 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/resources/index",
+    "pages/map/index",
+    "pages/publish/index",
+    "pages/events/index",
+    "pages/event-detail/index",
+    "pages/ticket/index",
+    "pages/feed/index",
+    "pages/academy/index",
+    "pages/mine/index",
+    "pages/verify/index",
+    "pages/steward/index"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTitleText": "会员空间",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f2f3f5"
+  },
+  "tabBar": {
+    "color": "#8a8f99",
+    "selectedColor": "#0a59f7",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/resources/index",
+        "text": "资源大厅"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

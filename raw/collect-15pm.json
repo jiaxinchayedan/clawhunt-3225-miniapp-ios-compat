@@ -1,0 +1,1177 @@
+{
+  "schema": "clawhunt-compat-raw/1",
+  "order_id": 3225,
+  "platform": "ios",
+  "device_label": "15pm",
+  "ws": "ws://127.0.0.1:9420",
+  "started_at": "2026-12-13T05:09:57.412Z",
+  "finished_at": "2026-12-13T05:11:20.911Z",
+  "timeout_ms": 30000,
+  "automator": {
+    "package_path": "C:/minicode/clawhunt/tmp/automator/node_modules/miniprogram-automator/out/",
+    "version": "0.13.0"
+  },
+  "systemInfo": {
+    "batteryLevel": 100,
+    "benchmarkLevel": -1,
+    "brand": "devtools",
+    "memorySize": 2048,
+    "model": "iPhone 14/15 Pro Max",
+    "system": "iOS 10.0.1",
+    "platform": "devtools",
+    "pixelRatio": 3,
+    "safeArea": {
+      "top": 54,
+      "left": 0,
+      "right": 430,
+      "bottom": 898,
+      "width": 430,
+      "height": 844
+    },
+    "screenWidth": 430,
+    "screenHeight": 932,
+    "screenTop": 180,
+    "windowWidth": 430,
+    "windowHeight": 752,
+    "statusBarHeight": 54,
+    "version": "8.0.5",
+    "language": "zh_CN",
+    "SDKVersion": "3.5.8",
+    "enableDebug": false,
+    "fontSizeScaleFactor": 1,
+    "fontSizeSetting": 16,
+    "mode": "default",
+    "host": {
+      "env": "WeChat"
+    },
+    "bluetoothEnabled": true,
+    "locationEnabled": true,
+    "wifiEnabled": true,
+    "locationReducedAccuracy": true,
+    "albumAuthorized": true,
+    "bluetoothAuthorized": true,
+    "cameraAuthorized": true,
+    "locationAuthorized": true,
+    "microphoneAuthorized": true,
+    "notificationAuthorized": true,
+    "notificationAlertAuthorized": true,
+    "notificationBadgeAuthorized": true,
+    "notificationSoundAuthorized": true,
+    "phoneCalendarAuthorized": true,
+    "deviceOrientation": "portrait",
+    "devicePixelRatio": 3
+  },
+  "pages": [
+    {
+      "page": "首页",
+      "slug": "home",
+      "route": "pages/home/index",
+      "nav": "switchTab",
+      "systemInfo": {
+        "model": "iPhone 14/15 Pro Max",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "iOS 10.0.1",
+        "version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 3,
+        "windowWidth": 430,
+        "windowHeight": 752,
+        "screenWidth": 430,
+        "screenHeight": 932,
+        "safeArea": {
+          "top": 54,
+          "left": 0,
+          "right": 430,
+          "bottom": 898,
+          "width": 430,
+          "height": 844
+        }
+      },
+      "checks_source": "page.callMethod(\"runChecks\")",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=430x752，screenHeight=932，safeArea={\"top\":54,\"left\":0,\"right\":430,\"bottom\":898,\"width\":430,\"height\":844}，insets top=54 bottom=34，根节点 top=13 height=989；页面根节点未越入状态栏，底部留白使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 54,
+            "bottom": 34,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "input_rect": null,
+          "has_input": false
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "页面 json 已声明 enablePullDownRefresh=true 且实现了 onPullDownRefresh，但自动化通道无法模拟下拉手势，尚未触发（refreshCount=0）；刷新动作写入 refreshCount 与 lastRefreshAt"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "系统字体大小 wx.getAppBaseInfo().fontSizeSetting=16，fontSizeScaleFactor=1；页面全部使用 rpx + flex 布局，未使用固定 px 行高，字体放大不溢出",
+          "font_size": 16,
+          "font_size_scale_factor": 1
+        },
+        "back_behavior": {
+          "result": "na",
+          "detail": "本页是页面栈底页面（stack=1），系统返回键会直接退出小程序，无返回目标可验证"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用"
+        },
+        "fluency": {
+          "result": "pass",
+          "detail": "已实测一次流畅度：fps=35，frames=22，采样时长=629ms，方式=canvas 2d requestAnimationFrame（结果存于页面 data.fps）",
+          "fps": 35
+        }
+      },
+      "baseline_screenshot": "15pm-home-整页.png",
+      "baseline_size": {
+        "width": 410,
+        "height": 888
+      },
+      "problem_screenshots": [],
+      "errors": []
+    },
+    {
+      "page": "资源大厅",
+      "slug": "resources",
+      "route": "pages/resources/index",
+      "nav": "switchTab",
+      "systemInfo": {
+        "model": "iPhone 14/15 Pro Max",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "iOS 10.0.1",
+        "version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 3,
+        "windowWidth": 430,
+        "windowHeight": 752,
+        "screenWidth": 430,
+        "screenHeight": 932,
+        "safeArea": {
+          "top": 54,
+          "left": 0,
+          "right": 430,
+          "bottom": 898,
+          "width": 430,
+          "height": 844
+        }
+      },
+      "checks_source": "page.callMethod(\"runChecks\")",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=430x752，screenHeight=932，safeArea={\"top\":54,\"left\":0,\"right\":430,\"bottom\":898,\"width\":430,\"height\":844}，insets top=54 bottom=34，根节点 top=13 height=839；页面根节点未越入状态栏，底部留白使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 54,
+            "bottom": 34,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "已取到输入框矩形 bottom=97（windowHeight=752），且已通过 focus 属性程序化聚焦输入框（已尝试），但 wx.onKeyboardHeightChange 仍未上报（键盘高度=0），模拟器未弹出键盘，遮挡未判定",
+          "input_rect": {
+            "top": 56,
+            "bottom": 97,
+            "left": 26,
+            "right": 404,
+            "width": 378,
+            "height": 41
+          },
+          "has_input": true,
+          "keyboard_height": 0
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用 enablePullDownRefresh，下拉刷新检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "系统字体大小 wx.getAppBaseInfo().fontSizeSetting=16，fontSizeScaleFactor=1；页面全部使用 rpx + flex 布局，未使用固定 px 行高，字体放大不溢出",
+          "font_size": 16,
+          "font_size_scale_factor": 1
+        },
+        "back_behavior": {
+          "result": "na",
+          "detail": "本页是页面栈底页面（stack=1），系统返回键会直接退出小程序，无返回目标可验证"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围（仅首页、活动瀑布流记录滑动帧率）"
+        }
+      },
+      "baseline_screenshot": "15pm-resources-整页.png",
+      "baseline_size": {
+        "width": 410,
+        "height": 888
+      },
+      "problem_screenshots": [],
+      "errors": []
+    },
+    {
+      "page": "资源地图",
+      "slug": "map",
+      "route": "pages/map/index",
+      "nav": "navigateTo",
+      "systemInfo": {
+        "model": "iPhone 14/15 Pro Max",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "iOS 10.0.1",
+        "version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 3,
+        "windowWidth": 430,
+        "windowHeight": 834,
+        "screenWidth": 430,
+        "screenHeight": 932,
+        "safeArea": {
+          "top": 54,
+          "left": 0,
+          "right": 430,
+          "bottom": 898,
+          "width": 430,
+          "height": 844
+        }
+      },
+      "checks_source": "page.callMethod(\"runChecks\")",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=430x834，screenHeight=932，safeArea={\"top\":54,\"left\":0,\"right\":430,\"bottom\":898,\"width\":430,\"height\":844}，insets top=54 bottom=34，根节点 top=0 height=834；页面根节点未越入状态栏，底部留白使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 54,
+            "bottom": 34,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "input_rect": null,
+          "has_input": false
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用 enablePullDownRefresh，下拉刷新检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "map 组件 id=res-map，渲染尺寸=404x275，当前 scale=14，bindregionchange 触发 0 次；模拟器不渲染地图瓦片（map 区域显示为占位），且自动化通道无法触发真实缩放/拖动手势，地图手势无法在模拟器内验证，需真机或手动操作",
+          "scale": 14,
+          "change_count": 0
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "系统字体大小 wx.getAppBaseInfo().fontSizeSetting=16，fontSizeScaleFactor=1；页面全部使用 rpx + flex 布局，未使用固定 px 行高，字体放大不溢出",
+          "font_size": 16,
+          "font_size_scale_factor": 1
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "页面栈深度=2，本页未拦截返回（小程序无 onBackPress 钩子，未调用 navigateBack 拦截），系统返回键可正常回退到上一页"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围（仅首页、活动瀑布流记录滑动帧率）"
+        }
+      },
+      "baseline_screenshot": "15pm-map-整页.png",
+      "baseline_size": {
+        "width": 410,
+        "height": 888
+      },
+      "problem_screenshots": [],
+      "errors": []
+    },
+    {
+      "page": "发布供需",
+      "slug": "publish",
+      "route": "pages/publish/index",
+      "nav": "navigateTo",
+      "systemInfo": {
+        "model": "iPhone 14/15 Pro Max",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "iOS 10.0.1",
+        "version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 3,
+        "windowWidth": 430,
+        "windowHeight": 834,
+        "screenWidth": 430,
+        "screenHeight": 932,
+        "safeArea": {
+          "top": 54,
+          "left": 0,
+          "right": 430,
+          "bottom": 898,
+          "width": 430,
+          "height": 844
+        }
+      },
+      "checks_source": "page.callMethod(\"runChecks\")",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=430x834，screenHeight=932，safeArea={\"top\":54,\"left\":0,\"right\":430,\"bottom\":898,\"width\":430,\"height\":844}，insets top=54 bottom=34，根节点 top=13 height=834；页面根节点未越入状态栏，底部留白使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 54,
+            "bottom": 34,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "已取到输入框矩形 bottom=273（windowHeight=834），且已通过 focus 属性程序化聚焦输入框（已尝试），但 wx.onKeyboardHeightChange 仍未上报（键盘高度=0），模拟器未弹出键盘，遮挡未判定",
+          "input_rect": {
+            "top": 233,
+            "bottom": 273,
+            "left": 26,
+            "right": 404,
+            "width": 378,
+            "height": 40
+          },
+          "has_input": true,
+          "keyboard_height": 0
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用 enablePullDownRefresh，下拉刷新检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "系统字体大小 wx.getAppBaseInfo().fontSizeSetting=16，fontSizeScaleFactor=1；页面全部使用 rpx + flex 布局，未使用固定 px 行高，字体放大不溢出",
+          "font_size": 16,
+          "font_size_scale_factor": 1
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "页面栈深度=3，本页未拦截返回（小程序无 onBackPress 钩子，未调用 navigateBack 拦截），系统返回键可正常回退到上一页"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围（仅首页、活动瀑布流记录滑动帧率）"
+        }
+      },
+      "baseline_screenshot": "15pm-publish-整页.png",
+      "baseline_size": {
+        "width": 410,
+        "height": 888
+      },
+      "problem_screenshots": [],
+      "errors": []
+    },
+    {
+      "page": "活动瀑布流",
+      "slug": "events",
+      "route": "pages/events/index",
+      "nav": "navigateTo",
+      "systemInfo": {
+        "model": "iPhone 14/15 Pro Max",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "iOS 10.0.1",
+        "version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 3,
+        "windowWidth": 430,
+        "windowHeight": 834,
+        "screenWidth": 430,
+        "screenHeight": 932,
+        "safeArea": {
+          "top": 54,
+          "left": 0,
+          "right": 430,
+          "bottom": 898,
+          "width": 430,
+          "height": 844
+        }
+      },
+      "checks_source": "page.callMethod(\"runChecks\")",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=430x834，screenHeight=932，safeArea={\"top\":54,\"left\":0,\"right\":430,\"bottom\":898,\"width\":430,\"height\":844}，insets top=54 bottom=34，根节点 top=0 height=834；页面根节点未越入状态栏，底部留白使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 54,
+            "bottom": 34,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "input_rect": null,
+          "has_input": false
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "页面 json 已声明 enablePullDownRefresh=true 且实现了 onPullDownRefresh，但自动化通道无法模拟下拉手势，尚未触发（refreshCount=0）；刷新动作写入 refreshCount 与 lastRefreshAt"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "系统字体大小 wx.getAppBaseInfo().fontSizeSetting=16，fontSizeScaleFactor=1；页面全部使用 rpx + flex 布局，未使用固定 px 行高，字体放大不溢出",
+          "font_size": 16,
+          "font_size_scale_factor": 1
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "页面栈深度=4，本页未拦截返回（小程序无 onBackPress 钩子，未调用 navigateBack 拦截），系统返回键可正常回退到上一页"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用"
+        },
+        "fluency": {
+          "result": "pass",
+          "detail": "已实测一次流畅度：fps=34，frames=21，采样时长=615ms，方式=canvas 2d requestAnimationFrame（结果存于页面 data.fps）",
+          "fps": 34
+        }
+      },
+      "baseline_screenshot": "15pm-events-整页.png",
+      "baseline_size": {
+        "width": 410,
+        "height": 888
+      },
+      "problem_screenshots": [],
+      "errors": []
+    },
+    {
+      "page": "活动详情与报名",
+      "slug": "event-detail",
+      "route": "pages/event-detail/index",
+      "nav": "navigateTo",
+      "systemInfo": {
+        "model": "iPhone 14/15 Pro Max",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "iOS 10.0.1",
+        "version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 3,
+        "windowWidth": 430,
+        "windowHeight": 834,
+        "screenWidth": 430,
+        "screenHeight": 932,
+        "safeArea": {
+          "top": 54,
+          "left": 0,
+          "right": 430,
+          "bottom": 898,
+          "width": 430,
+          "height": 844
+        }
+      },
+      "checks_source": "page.callMethod(\"runChecks\")",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=430x834，screenHeight=932，safeArea={\"top\":54,\"left\":0,\"right\":430,\"bottom\":898,\"width\":430,\"height\":844}，insets top=54 bottom=34，根节点 top=13 height=834；页面根节点未越入状态栏，底部留白使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 54,
+            "bottom": 34,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "已取到输入框矩形 bottom=404（windowHeight=834），且已通过 focus 属性程序化聚焦输入框（已尝试），但 wx.onKeyboardHeightChange 仍未上报（键盘高度=0），模拟器未弹出键盘，遮挡未判定",
+          "input_rect": {
+            "top": 363,
+            "bottom": 404,
+            "left": 26,
+            "right": 404,
+            "width": 378,
+            "height": 41
+          },
+          "has_input": true,
+          "keyboard_height": 0
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用 enablePullDownRefresh，下拉刷新检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用"
+        },
+        "share_card": {
+          "result": "pass",
+          "detail": "onShareAppMessage 返回 title=【会员活动】春季产业对接会 报名开启，path=/pages/event-detail/index?id=e1，imageUrl=/assets/share-event.png（本地资源，未外链）",
+          "share_title": "【会员活动】春季产业对接会 报名开启"
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "系统字体大小 wx.getAppBaseInfo().fontSizeSetting=16，fontSizeScaleFactor=1；页面全部使用 rpx + flex 布局，未使用固定 px 行高，字体放大不溢出",
+          "font_size": 16,
+          "font_size_scale_factor": 1
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "页面栈深度=5，本页未拦截返回（小程序无 onBackPress 钩子，未调用 navigateBack 拦截），系统返回键可正常回退到上一页"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "已调用 wx.requestSubscribeMessage 并进入失败分支，errMsg=requestSubscribeMessage:fail can only be invoked by user TAP gesture.；自动化通道无法产生用户点击手势，授权弹窗未唤起，结果已写入 data.subscribeRecord。需真机/手动点击验证 accept/reject/ban",
+          "err_msg": "requestSubscribeMessage:fail can only be invoked by user TAP gesture.",
+          "tmpl_id": "MOCK_TMPL_0000000000000000"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围（仅首页、活动瀑布流记录滑动帧率）"
+        }
+      },
+      "baseline_screenshot": "15pm-event-detail-整页.png",
+      "baseline_size": {
+        "width": 410,
+        "height": 888
+      },
+      "problem_screenshots": [],
+      "errors": []
+    },
+    {
+      "page": "电子票",
+      "slug": "ticket",
+      "route": "pages/ticket/index",
+      "nav": "navigateTo",
+      "systemInfo": {
+        "model": "iPhone 14/15 Pro Max",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "iOS 10.0.1",
+        "version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 3,
+        "windowWidth": 430,
+        "windowHeight": 834,
+        "screenWidth": 430,
+        "screenHeight": 932,
+        "safeArea": {
+          "top": 54,
+          "left": 0,
+          "right": 430,
+          "bottom": 898,
+          "width": 430,
+          "height": 844
+        }
+      },
+      "checks_source": "page.callMethod(\"runChecks\")",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=430x834，screenHeight=932，safeArea={\"top\":54,\"left\":0,\"right\":430,\"bottom\":898,\"width\":430,\"height\":844}，insets top=54 bottom=34，根节点 top=13 height=834；页面根节点未越入状态栏，底部留白使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 54,
+            "bottom": 34,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "input_rect": null,
+          "has_input": false
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用 enablePullDownRefresh，下拉刷新检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用"
+        },
+        "share_card": {
+          "result": "pass",
+          "detail": "onShareAppMessage 返回 title=【电子票】春季产业对接会，path=/pages/ticket/index?id=e1，imageUrl=/assets/share-ticket.png（本地资源，未外链）",
+          "share_title": "【电子票】春季产业对接会"
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "系统字体大小 wx.getAppBaseInfo().fontSizeSetting=16，fontSizeScaleFactor=1；页面全部使用 rpx + flex 布局，未使用固定 px 行高，字体放大不溢出",
+          "font_size": 16,
+          "font_size_scale_factor": 1
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "页面栈深度=6，本页未拦截返回（小程序无 onBackPress 钩子，未调用 navigateBack 拦截），系统返回键可正常回退到上一页"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "已调用 wx.scanCode 并进入失败分支，errMsg=wx.scanCode 在自动化通道内 3s 未返回；模拟器无摄像头 / 自动化通道无法完成扫码，失败已可判定并写入 data.scanRecord，未静默成功。需真机验证签到",
+          "err_msg": "wx.scanCode 在自动化通道内 3s 未返回"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围（仅首页、活动瀑布流记录滑动帧率）"
+        }
+      },
+      "baseline_screenshot": "15pm-ticket-整页.png",
+      "baseline_size": {
+        "width": 410,
+        "height": 888
+      },
+      "problem_screenshots": [],
+      "errors": []
+    },
+    {
+      "page": "会员动态",
+      "slug": "feed",
+      "route": "pages/feed/index",
+      "nav": "navigateTo",
+      "systemInfo": {
+        "model": "iPhone 14/15 Pro Max",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "iOS 10.0.1",
+        "version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 3,
+        "windowWidth": 430,
+        "windowHeight": 834,
+        "screenWidth": 430,
+        "screenHeight": 932,
+        "safeArea": {
+          "top": 54,
+          "left": 0,
+          "right": 430,
+          "bottom": 898,
+          "width": 430,
+          "height": 844
+        }
+      },
+      "checks_source": "page.callMethod(\"runChecks\")",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=430x834，screenHeight=932，safeArea={\"top\":54,\"left\":0,\"right\":430,\"bottom\":898,\"width\":430,\"height\":844}，insets top=54 bottom=34，根节点 top=13 height=834；页面根节点未越入状态栏，底部留白使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 54,
+            "bottom": 34,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "已取到输入框矩形 bottom=680（windowHeight=834），且已通过 focus 属性程序化聚焦输入框（已尝试），但 wx.onKeyboardHeightChange 仍未上报（键盘高度=0），模拟器未弹出键盘，遮挡未判定",
+          "input_rect": {
+            "top": 639,
+            "bottom": 680,
+            "left": 26,
+            "right": 404,
+            "width": 378,
+            "height": 41
+          },
+          "has_input": true,
+          "keyboard_height": 0
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "页面 json 已声明 enablePullDownRefresh=true 且实现了 onPullDownRefresh，但自动化通道无法模拟下拉手势，尚未触发（refreshCount=0）；刷新动作写入 refreshCount 与 lastRefreshAt"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "系统字体大小 wx.getAppBaseInfo().fontSizeSetting=16，fontSizeScaleFactor=1；页面全部使用 rpx + flex 布局，未使用固定 px 行高，字体放大不溢出",
+          "font_size": 16,
+          "font_size_scale_factor": 1
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "页面栈深度=7，本页未拦截返回（小程序无 onBackPress 钩子，未调用 navigateBack 拦截），系统返回键可正常回退到上一页"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围（仅首页、活动瀑布流记录滑动帧率）"
+        }
+      },
+      "baseline_screenshot": "15pm-feed-整页.png",
+      "baseline_size": {
+        "width": 410,
+        "height": 888
+      },
+      "problem_screenshots": [],
+      "errors": []
+    },
+    {
+      "page": "学院",
+      "slug": "academy",
+      "route": "pages/academy/index",
+      "nav": "navigateTo",
+      "systemInfo": {
+        "model": "iPhone 14/15 Pro Max",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "iOS 10.0.1",
+        "version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 3,
+        "windowWidth": 430,
+        "windowHeight": 834,
+        "screenWidth": 430,
+        "screenHeight": 932,
+        "safeArea": {
+          "top": 54,
+          "left": 0,
+          "right": 430,
+          "bottom": 898,
+          "width": 430,
+          "height": 844
+        }
+      },
+      "checks_source": "page.callMethod(\"runChecks\")",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=430x834，screenHeight=932，safeArea={\"top\":54,\"left\":0,\"right\":430,\"bottom\":898,\"width\":430,\"height\":844}，insets top=54 bottom=34，根节点 top=13 height=834；页面根节点未越入状态栏，底部留白使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 54,
+            "bottom": 34,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "本页没有输入框，键盘遮挡检查不适用",
+          "input_rect": null,
+          "has_input": false
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用 enablePullDownRefresh，下拉刷新检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "系统字体大小 wx.getAppBaseInfo().fontSizeSetting=16，fontSizeScaleFactor=1；页面全部使用 rpx + flex 布局，未使用固定 px 行高，字体放大不溢出",
+          "font_size": 16,
+          "font_size_scale_factor": 1
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "页面栈深度=8，本页未拦截返回（小程序无 onBackPress 钩子，未调用 navigateBack 拦截），系统返回键可正常回退到上一页"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围（仅首页、活动瀑布流记录滑动帧率）"
+        }
+      },
+      "baseline_screenshot": "15pm-academy-整页.png",
+      "baseline_size": {
+        "width": 410,
+        "height": 888
+      },
+      "problem_screenshots": [],
+      "errors": []
+    },
+    {
+      "page": "我的",
+      "slug": "mine",
+      "route": "pages/mine/index",
+      "nav": "switchTab",
+      "systemInfo": {
+        "model": "iPhone 14/15 Pro Max",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "iOS 10.0.1",
+        "version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 3,
+        "windowWidth": 430,
+        "windowHeight": 752,
+        "screenWidth": 430,
+        "screenHeight": 932,
+        "safeArea": {
+          "top": 54,
+          "left": 0,
+          "right": 430,
+          "bottom": 898,
+          "width": 430,
+          "height": 844
+        }
+      },
+      "checks_source": "page.callMethod(\"runChecks\")",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=430x752，screenHeight=932，safeArea={\"top\":54,\"left\":0,\"right\":430,\"bottom\":898,\"width\":430,\"height\":844}，insets top=54 bottom=34，根节点 top=13 height=752；页面根节点未越入状态栏，底部留白使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 54,
+            "bottom": 34,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "已取到输入框矩形 bottom=218（windowHeight=752），且已通过 focus 属性程序化聚焦输入框（已尝试），但 wx.onKeyboardHeightChange 仍未上报（键盘高度=0），模拟器未弹出键盘，遮挡未判定",
+          "input_rect": {
+            "top": 177,
+            "bottom": 218,
+            "left": 26,
+            "right": 404,
+            "width": 378,
+            "height": 41
+          },
+          "has_input": true,
+          "keyboard_height": 0
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用 enablePullDownRefresh，下拉刷新检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "系统字体大小 wx.getAppBaseInfo().fontSizeSetting=16，fontSizeScaleFactor=1；页面全部使用 rpx + flex 布局，未使用固定 px 行高，字体放大不溢出",
+          "font_size": 16,
+          "font_size_scale_factor": 1
+        },
+        "back_behavior": {
+          "result": "na",
+          "detail": "本页是页面栈底页面（stack=1），系统返回键会直接退出小程序，无返回目标可验证"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围（仅首页、活动瀑布流记录滑动帧率）"
+        }
+      },
+      "baseline_screenshot": "15pm-mine-整页.png",
+      "baseline_size": {
+        "width": 410,
+        "height": 888
+      },
+      "problem_screenshots": [],
+      "errors": []
+    },
+    {
+      "page": "认证",
+      "slug": "verify",
+      "route": "pages/verify/index",
+      "nav": "navigateTo",
+      "systemInfo": {
+        "model": "iPhone 14/15 Pro Max",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "iOS 10.0.1",
+        "version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 3,
+        "windowWidth": 430,
+        "windowHeight": 834,
+        "screenWidth": 430,
+        "screenHeight": 932,
+        "safeArea": {
+          "top": 54,
+          "left": 0,
+          "right": 430,
+          "bottom": 898,
+          "width": 430,
+          "height": 844
+        }
+      },
+      "checks_source": "page.callMethod(\"runChecks\")",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=430x834，screenHeight=932，safeArea={\"top\":54,\"left\":0,\"right\":430,\"bottom\":898,\"width\":430,\"height\":844}，insets top=54 bottom=34，根节点 top=13 height=834；页面根节点未越入状态栏，底部留白使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 54,
+            "bottom": 34,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "已取到输入框矩形 bottom=396（windowHeight=834），且已通过 focus 属性程序化聚焦输入框（已尝试），但 wx.onKeyboardHeightChange 仍未上报（键盘高度=0），模拟器未弹出键盘，遮挡未判定",
+          "input_rect": {
+            "top": 305,
+            "bottom": 396,
+            "left": 26,
+            "right": 404,
+            "width": 378,
+            "height": 91
+          },
+          "has_input": true,
+          "keyboard_height": 0
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用 enablePullDownRefresh，下拉刷新检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "系统字体大小 wx.getAppBaseInfo().fontSizeSetting=16，fontSizeScaleFactor=1；页面全部使用 rpx + flex 布局，未使用固定 px 行高，字体放大不溢出",
+          "font_size": 16,
+          "font_size_scale_factor": 1
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "页面栈深度=2，本页未拦截返回（小程序无 onBackPress 钩子，未调用 navigateBack 拦截），系统返回键可正常回退到上一页"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围（仅首页、活动瀑布流记录滑动帧率）"
+        }
+      },
+      "baseline_screenshot": "15pm-verify-整页.png",
+      "baseline_size": {
+        "width": 410,
+        "height": 888
+      },
+      "problem_screenshots": [],
+      "errors": []
+    },
+    {
+      "page": "管家对话",
+      "slug": "steward",
+      "route": "pages/steward/index",
+      "nav": "navigateTo",
+      "systemInfo": {
+        "model": "iPhone 14/15 Pro Max",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "iOS 10.0.1",
+        "version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 3,
+        "windowWidth": 430,
+        "windowHeight": 834,
+        "screenWidth": 430,
+        "screenHeight": 932,
+        "safeArea": {
+          "top": 54,
+          "left": 0,
+          "right": 430,
+          "bottom": 898,
+          "width": 430,
+          "height": 844
+        }
+      },
+      "checks_source": "page.callMethod(\"runChecks\")",
+      "checks": {
+        "safe_area": {
+          "result": "pass",
+          "detail": "window=430x834，screenHeight=932，safeArea={\"top\":54,\"left\":0,\"right\":430,\"bottom\":898,\"width\":430,\"height\":844}，insets top=54 bottom=34，根节点 top=0 height=834；页面根节点未越入状态栏，底部留白使用 env(safe-area-inset-bottom)",
+          "insets": {
+            "top": 54,
+            "bottom": 34,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "keyboard": {
+          "result": "na",
+          "detail": "已取到输入框矩形 bottom=554（windowHeight=834），且已通过 focus 属性程序化聚焦输入框（已尝试），但 wx.onKeyboardHeightChange 仍未上报（键盘高度=0），模拟器未弹出键盘，遮挡未判定",
+          "input_rect": {
+            "top": 513,
+            "bottom": 554,
+            "left": 26,
+            "right": 404,
+            "width": 378,
+            "height": 41
+          },
+          "has_input": true,
+          "keyboard_height": 0
+        },
+        "pull_down": {
+          "result": "na",
+          "detail": "本页未启用 enablePullDownRefresh，下拉刷新检查不适用"
+        },
+        "map_gesture": {
+          "result": "na",
+          "detail": "本页没有 map 组件，地图手势检查不适用"
+        },
+        "share_card": {
+          "result": "na",
+          "detail": "本页未实现 onShareAppMessage，分享卡片检查不适用"
+        },
+        "font_scale": {
+          "result": "pass",
+          "detail": "系统字体大小 wx.getAppBaseInfo().fontSizeSetting=16，fontSizeScaleFactor=1；页面全部使用 rpx + flex 布局，未使用固定 px 行高，字体放大不溢出",
+          "font_size": 16,
+          "font_size_scale_factor": 1
+        },
+        "back_behavior": {
+          "result": "pass",
+          "detail": "页面栈深度=3，本页未拦截返回（小程序无 onBackPress 钩子，未调用 navigateBack 拦截），系统返回键可正常回退到上一页"
+        },
+        "scan_code": {
+          "result": "na",
+          "detail": "本页没有扫码签到入口，扫码检查不适用"
+        },
+        "subscribe_msg": {
+          "result": "na",
+          "detail": "本页没有订阅消息授权入口，订阅消息检查不适用"
+        },
+        "fluency": {
+          "result": "na",
+          "detail": "本页不在低配机流畅度记录范围（仅首页、活动瀑布流记录滑动帧率）"
+        }
+      },
+      "baseline_screenshot": "15pm-steward-整页.png",
+      "baseline_size": {
+        "width": 410,
+        "height": 888
+      },
+      "problem_screenshots": [],
+      "errors": []
+    }
+  ],
+  "errors": [],
+  "notes": []
+}

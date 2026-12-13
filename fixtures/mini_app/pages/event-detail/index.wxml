@@ -1,0 +1,37 @@
+<view class="page-root" data-page="活动详情与报名" data-page-slug="event-detail">
+  <view class="hero" style="background:{{event.cover}};">
+    <view class="hero-title">{{event.title}}</view>
+    <view class="hero-meta">{{event.date}} · {{event.place}}</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">活动信息</view>
+    <view class="muted">费用：{{event.fee}}（金额单位：分）</view>
+    <view class="muted">已报名：{{joined}} 人</view>
+    <view class="divider"></view>
+    <view class="desc">本活动为兼容性被测演示内容，全部信息为虚构数据。报名后可在「电子票」页查看票码并扫码签到。</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">报名</view>
+    <view class="label">联系人</view>
+    <input id="ed-contact" class="field" focus="{{contactFocus}}" type="text" placeholder="联系人姓名（虚构）" value="{{contact}}" bindinput="onContact" />
+    <view class="row" style="margin-top:24rpx;">
+      <view class="btn" bindtap="onJoin">{{joined ? '已报名' : '立即报名'}}</view>
+      <view class="btn ghost" bindtap="goTicket">查看电子票</view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">订阅消息授权</view>
+    <view class="muted">模板 ID（页面常量）：{{tmplId}}</view>
+    <view class="btn" bindtap="onSubscribe">开启报名结果通知</view>
+    <view class="muted" wx:if="{{subscribeText}}">结果：{{subscribeText}}</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">分享</view>
+    <button class="btn share-btn" open-type="share">分享给会员</button>
+    <view class="muted">分享卡片标题：{{shareTitle}}</view>
+  </view>
+</view>

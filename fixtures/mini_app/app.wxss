@@ -1,0 +1,91 @@
+/* 全局样式：所有页面共用，统一处理安全区留白 */
+page {
+  background-color: #f2f3f5;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  font-size: 28rpx;
+  color: #1f2329;
+  box-sizing: border-box;
+}
+
+.page-root {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding-bottom: calc(32rpx + env(safe-area-inset-bottom));
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16rpx;
+  margin: 24rpx;
+  padding: 24rpx;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.04);
+}
+
+.card-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  margin-bottom: 12rpx;
+}
+
+.muted {
+  color: #8a8f99;
+  font-size: 24rpx;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  margin: 12rpx 12rpx 0 0;
+  padding: 14rpx 28rpx;
+  border-radius: 999rpx;
+  background: #0a59f7;
+  color: #ffffff;
+  font-size: 26rpx;
+  line-height: 1.4;
+}
+
+.btn.ghost {
+  background: #eef3ff;
+  color: #0a59f7;
+}
+
+.field {
+  width: 100%;
+  box-sizing: border-box;
+  border: 2rpx solid #dcdfe6;
+  border-radius: 12rpx;
+  padding: 18rpx 20rpx;
+  font-size: 28rpx;
+  background: #ffffff;
+}
+
+/* input 默认高度固定（约 1.4rem），叠加上下内边距会把内容区压到比文字行高还矮，
+   导致 placeholder 与输入文字被上下裁切；因此对 input 显式指定高度与行高，textarea 保持原内边距。 */
+input.field {
+  height: 72rpx;
+  line-height: 72rpx;
+  padding: 0 20rpx;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6rpx 16rpx;
+  border-radius: 8rpx;
+  background: #f0f4ff;
+  color: #0a59f7;
+  font-size: 22rpx;
+  margin: 0 12rpx 12rpx 0;
+}
+
+.divider {
+  height: 2rpx;
+  background: #eceef2;
+  margin: 20rpx 0;
+}

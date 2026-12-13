@@ -1,0 +1,25 @@
+<view class="page-root" data-page="发布供需" data-page-slug="publish">
+  <view class="card">
+    <view class="card-title">发布供需</view>
+    <view class="label">标题</view>
+    <input id="pub-title" class="field" type="text" placeholder="一句话说明需求" value="{{title}}" bindinput="onTitle" maxlength="40" />
+    <view class="label">需求类型</view>
+    <picker mode="selector" range="{{types}}" value="{{typeIndex}}" bindchange="onType">
+      <view class="field picker">{{types[typeIndex]}}</view>
+    </picker>
+    <view class="label">详细描述</view>
+    <textarea id="pub-desc" class="field textarea" focus="{{descFocus}}" placeholder="补充背景、预算与期望时间" value="{{desc}}" bindinput="onDesc" maxlength="300" auto-height="false" />
+    <view class="label">预算（分）</view>
+    <input id="pub-budget" class="field" type="number" placeholder="例如 3000" value="{{budget}}" bindinput="onBudget" />
+    <view class="row" style="margin-top:24rpx;">
+      <view class="btn" bindtap="onSubmit">提交</view>
+      <view class="btn ghost" bindtap="onReset">清空</view>
+    </view>
+    <view class="muted" wx:if="{{submitted}}">已提交（本地 mock）：{{submittedAt}}</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">键盘状态</view>
+    <view class="muted">wx.onKeyboardHeightChange 上报高度：{{keyboardHeight}}px</view>
+  </view>
+</view>

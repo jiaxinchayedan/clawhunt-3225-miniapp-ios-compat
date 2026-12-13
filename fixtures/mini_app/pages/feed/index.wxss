@@ -1,0 +1,4 @@
+.feed-head { display: flex; align-items: center; }
+.avatar { width: 64rpx; height: 64rpx; border-radius: 50%; background: #0a59f7; color: #fff; text-align: center; line-height: 64rpx; margin-right: 16rpx; }
+.feed-author { font-size: 28rpx; font-weight: 600; }
+.feed-content { font-size: 28rpx; line-height: 1.6; margin: 16rpx 0; }

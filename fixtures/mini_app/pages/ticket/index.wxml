@@ -1,0 +1,25 @@
+<view class="page-root" data-page="电子票" data-page-slug="ticket">
+  <view class="card ticket">
+    <view class="ticket-title">{{ticket.title}}</view>
+    <view class="muted">{{ticket.date}} · {{ticket.place}}</view>
+    <view class="divider"></view>
+    <view class="code-grid">
+      <view class="code-cell {{item.on ? 'on' : ''}}" wx:for="{{codeCells}}" wx:key="i"></view>
+    </view>
+    <view class="muted">票码：{{ticket.code}}（虚构）</view>
+    <view class="muted">签到状态：{{checkinText}}</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">扫码签到</view>
+    <view class="muted">现场出示票码或扫描主办方签到码；模拟器无摄像头时会走失败分支并记录 errMsg。</view>
+    <view class="btn" bindtap="onScan">扫码签到</view>
+    <view class="muted" wx:if="{{scanText}}">结果：{{scanText}}</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">分享</view>
+    <button class="btn share-btn" open-type="share">分享电子票</button>
+    <view class="muted">分享卡片标题：{{shareTitle}}</view>
+  </view>
+</view>

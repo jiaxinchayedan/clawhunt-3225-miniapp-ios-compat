@@ -1,0 +1,6 @@
+.ticket { text-align: center; }
+.ticket-title { font-size: 36rpx; font-weight: 700; }
+.code-grid { width: 360rpx; margin: 24rpx auto; display: flex; flex-wrap: wrap; background: #fff; }
+.code-cell { width: 30rpx; height: 30rpx; background: #f0f1f4; }
+.code-cell.on { background: #1f2329; }
+.share-btn { margin: 12rpx 0 0; padding: 0 28rpx; line-height: 2.4; font-size: 26rpx; background: #0a59f7; color: #fff; }

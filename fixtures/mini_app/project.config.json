@@ -1,0 +1,22 @@
+{
+  "description": "会员空间平台 · 小程序兼容性被测工程（12 页，全部数据虚构）",
+  "miniprogramRoot": "./",
+  "compileType": "miniprogram",
+  "appid": "wx2cc2e30a6c8e521d",
+  "projectname": "mini-app-compat-fixture",
+  "libVersion": "3.5.8",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": false,
+    "newFeature": true,
+    "coverView": true,
+    "packNpmManually": false,
+    "ignoreUploadUnusedFiles": true,
+    "compileWorklet": false,
+    "minifyWXML": true
+  },
+  "condition": {}
+}

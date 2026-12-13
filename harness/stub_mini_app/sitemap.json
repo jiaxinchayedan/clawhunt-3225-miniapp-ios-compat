@@ -1,0 +1,9 @@
+{
+  "desc": "桩工程",
+  "rules": [
+    {
+      "action": "allow",
+      "page": "*"
+    }
+  ]
+}

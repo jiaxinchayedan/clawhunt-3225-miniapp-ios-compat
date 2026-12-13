@@ -1,0 +1,6 @@
+.hero { margin: 24rpx; border-radius: 16rpx; padding: 40rpx 24rpx; color: #fff; }
+.hero-title { font-size: 40rpx; font-weight: 700; }
+.hero-meta { font-size: 24rpx; opacity: 0.92; margin-top: 12rpx; }
+.desc { font-size: 26rpx; color: #4a4f57; line-height: 1.6; }
+.label { font-size: 24rpx; color: #4a4f57; margin: 20rpx 0 10rpx; }
+.share-btn { margin: 12rpx 0 0; padding: 0 28rpx; line-height: 2.4; font-size: 26rpx; background: #0a59f7; color: #fff; }

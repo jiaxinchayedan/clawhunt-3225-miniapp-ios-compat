@@ -1,0 +1,27 @@
+<scroll-view class="page-root" data-page="活动瀑布流" data-page-slug="events" scroll-y="true" scroll-top="{{scrollTop}}" style="height:100vh;" bindscroll="onScroll">
+  <view class="card">
+    <view class="card-title">活动瀑布流</view>
+    <view class="muted">下拉刷新次数：{{refreshCount}}（最近 {{lastRefreshAt}}）</view>
+    <view class="muted">实测帧率 fps：{{fps}}（frames={{fpsFrames}}，{{fpsDuration}}ms）</view>
+    <view class="muted">滚动事件累计：{{scrollCount}}</view>
+    <canvas type="2d" id="fps-canvas" class="fps-canvas"></canvas>
+    <view class="btn ghost" bindtap="measureNow">重新测一次帧率</view>
+  </view>
+
+  <view class="waterfall">
+    <view class="col">
+      <view class="wf-item" wx:for="{{leftCol}}" wx:key="id" data-id="{{item.id}}" bindtap="goDetail" style="background:{{item.cover}};height:{{item.height}}rpx;">
+        <view class="wf-title">{{item.title}}</view>
+        <view class="wf-meta">{{item.date}}</view>
+        <view class="wf-meta">{{item.place}} · {{item.joined}} 人已报名</view>
+      </view>
+    </view>
+    <view class="col">
+      <view class="wf-item" wx:for="{{rightCol}}" wx:key="id" data-id="{{item.id}}" bindtap="goDetail" style="background:{{item.cover}};height:{{item.height}}rpx;">
+        <view class="wf-title">{{item.title}}</view>
+        <view class="wf-meta">{{item.date}}</view>
+        <view class="wf-meta">{{item.place}} · {{item.joined}} 人已报名</view>
+      </view>
+    </view>
+  </view>
+</scroll-view>

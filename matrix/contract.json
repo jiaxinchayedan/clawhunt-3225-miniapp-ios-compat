@@ -1,0 +1,122 @@
+{
+  "schema": "clawhunt-compat-contract/1",
+  "order_id": 3225,
+  "status": "待客户确认",
+  "note": "pages 直接取工单【本单范围】逐字列出的 12 个中文页名，不另造映射；page_map 仅为被测小程序工程的技术路由标识。",
+  "result_enum": [
+    "通过",
+    "问题",
+    "n/a"
+  ],
+  "severity_enum": [
+    "S1阻断",
+    "S2严重",
+    "S3一般"
+  ],
+  "verdict_enum": [
+    "通过",
+    "有问题",
+    "部分未判定",
+    "未采集"
+  ],
+  "source_enum": [
+    "automator 实测（微信开发者工具模拟器）",
+    "未采集"
+  ],
+  "pages": [
+    "首页",
+    "资源大厅",
+    "资源地图",
+    "发布供需",
+    "活动瀑布流",
+    "活动详情与报名",
+    "电子票",
+    "会员动态",
+    "学院",
+    "我的",
+    "认证",
+    "管家对话"
+  ],
+  "page_map": {
+    "首页": "pages/home/index",
+    "资源大厅": "pages/resources/index",
+    "资源地图": "pages/map/index",
+    "发布供需": "pages/publish/index",
+    "活动瀑布流": "pages/events/index",
+    "活动详情与报名": "pages/event-detail/index",
+    "电子票": "pages/ticket/index",
+    "会员动态": "pages/feed/index",
+    "学院": "pages/academy/index",
+    "我的": "pages/mine/index",
+    "认证": "pages/verify/index",
+    "管家对话": "pages/steward/index"
+  },
+  "page_slug": {
+    "首页": "home",
+    "资源大厅": "resources",
+    "资源地图": "map",
+    "发布供需": "publish",
+    "活动瀑布流": "events",
+    "活动详情与报名": "event-detail",
+    "电子票": "ticket",
+    "会员动态": "feed",
+    "学院": "academy",
+    "我的": "mine",
+    "认证": "verify",
+    "管家对话": "steward"
+  },
+  "checks": [
+    {
+      "key": "safe_area",
+      "name": "安全区"
+    },
+    {
+      "key": "keyboard",
+      "name": "键盘遮挡"
+    },
+    {
+      "key": "pull_refresh",
+      "name": "下拉刷新"
+    },
+    {
+      "key": "map_gesture",
+      "name": "地图手势"
+    },
+    {
+      "key": "share_card",
+      "name": "分享卡片"
+    }
+  ],
+  "input_pages": [
+    "首页",
+    "资源大厅",
+    "发布供需",
+    "活动详情与报名",
+    "会员动态",
+    "认证",
+    "管家对话"
+  ],
+  "app_root": "fixtures/mini_app",
+  "stub_app_root": "harness/stub_mini_app",
+  "expected_rows": 36,
+  "expected_devices": 3,
+  "matrix_csv": "matrix/ios_compat_matrix.csv",
+  "matrix_md": "matrix/ios_compat_matrix.md",
+  "issues_md": "issues/issues.md",
+  "manifest": "screenshots/manifest.json",
+  "redact_list": "matrix/redact_list.json",
+  "devices_file": "matrix/devices.json",
+  "page_result_map": {
+    "pass": "通过",
+    "fail": "问题",
+    "na": "n/a"
+  },
+  "page_check_keys": {
+    "安全区": "safe_area",
+    "键盘遮挡": "keyboard",
+    "下拉刷新": "pull_down",
+    "地图手势": "map_gesture",
+    "分享卡片": "share_card"
+  },
+  "interface_note": "被测工程 fixtures/mini_app 每页实现 runChecks()，返回 {page, slug, checks:{<key>:{result, detail, ...}}}，result 取值 pass/fail/na；harness 按 page_result_map 归一到本契约的 result_enum。页面未提供的 phenomenon/steps/expected/actual/severity 由 harness 模板补全并在问题条目中标注「待人工确认」。"
+}

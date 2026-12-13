@@ -1,0 +1,149 @@
+{
+  "schema": "clawhunt-compat-config/1",
+  "ws": "ws://127.0.0.1:9420",
+  "timeout_ms": 30000,
+  "nav_probe_timeout_ms": 6000,
+  "prepare_timeout_ms": 8000,
+  "budget_ms": 1800000,
+  "settle_ms": 1200,
+  "raw_dir": "raw",
+  "screenshot_dir": "screenshots",
+  "manifest": "screenshots/manifest.json",
+  "issues_md": "issues/issues.md",
+  "app_root": "fixtures/mini_app",
+  "stub_app_root": "harness/stub_mini_app",
+  "baseline_shot_suffix": "整页",
+  "problem_shot_suffix": "问题",
+  "result_map": {
+    "pass": "通过",
+    "fail": "问题",
+    "na": "n/a",
+    "通过": "通过",
+    "问题": "问题",
+    "n/a": "n/a"
+  },
+  "fluency_source_key": "fluency",
+  "pages": [
+    {
+      "name": "首页",
+      "slug": "home",
+      "route": "pages/home/index",
+      "has_input": true,
+      "tab": true
+    },
+    {
+      "name": "资源大厅",
+      "slug": "resources",
+      "route": "pages/resources/index",
+      "has_input": true,
+      "tab": true
+    },
+    {
+      "name": "资源地图",
+      "slug": "map",
+      "route": "pages/map/index",
+      "has_input": false,
+      "tab": false
+    },
+    {
+      "name": "发布供需",
+      "slug": "publish",
+      "route": "pages/publish/index",
+      "has_input": true,
+      "tab": false
+    },
+    {
+      "name": "活动瀑布流",
+      "slug": "events",
+      "route": "pages/events/index",
+      "has_input": false,
+      "tab": false
+    },
+    {
+      "name": "活动详情与报名",
+      "slug": "event-detail",
+      "route": "pages/event-detail/index",
+      "has_input": true,
+      "tab": false
+    },
+    {
+      "name": "电子票",
+      "slug": "ticket",
+      "route": "pages/ticket/index",
+      "has_input": false,
+      "tab": false
+    },
+    {
+      "name": "会员动态",
+      "slug": "feed",
+      "route": "pages/feed/index",
+      "has_input": true,
+      "tab": false
+    },
+    {
+      "name": "学院",
+      "slug": "academy",
+      "route": "pages/academy/index",
+      "has_input": false,
+      "tab": false
+    },
+    {
+      "name": "我的",
+      "slug": "mine",
+      "route": "pages/mine/index",
+      "has_input": false,
+      "tab": true
+    },
+    {
+      "name": "认证",
+      "slug": "verify",
+      "route": "pages/verify/index",
+      "has_input": true,
+      "tab": false
+    },
+    {
+      "name": "管家对话",
+      "slug": "steward",
+      "route": "pages/steward/index",
+      "has_input": true,
+      "tab": false
+    }
+  ],
+  "order_id": 3225,
+  "platform": "ios",
+  "matrix_csv": "matrix/ios_compat_matrix.csv",
+  "matrix_md": "matrix/ios_compat_matrix.md",
+  "issue_prefix": "IOS",
+  "devices": [
+    "se",
+    "13",
+    "15pm"
+  ],
+  "checks": [
+    {
+      "key": "safe_area",
+      "name": "安全区",
+      "source_key": "safe_area"
+    },
+    {
+      "key": "keyboard",
+      "name": "键盘遮挡",
+      "source_key": "keyboard"
+    },
+    {
+      "key": "pull_refresh",
+      "name": "下拉刷新",
+      "source_key": "pull_down"
+    },
+    {
+      "key": "map_gesture",
+      "name": "地图手势",
+      "source_key": "map_gesture"
+    },
+    {
+      "key": "share_card",
+      "name": "分享卡片",
+      "source_key": "share_card"
+    }
+  ]
+}

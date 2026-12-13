@@ -1,0 +1,26 @@
+<view class="page-root" data-page="会员动态" data-page-slug="feed">
+  <view class="card">
+    <view class="card-title">会员动态</view>
+    <view class="muted">下拉刷新次数：{{refreshCount}}（最近 {{lastRefreshAt}}）</view>
+  </view>
+
+  <view class="card" wx:for="{{list}}" wx:key="id">
+    <view class="feed-head">
+      <view class="avatar">{{item.author[0]}}</view>
+      <view>
+        <view class="feed-author">{{item.author}}</view>
+        <view class="muted">{{item.time}}</view>
+      </view>
+    </view>
+    <view class="feed-content">{{item.content}}</view>
+    <view class="row">
+      <view class="tag" data-id="{{item.id}}" bindtap="onLike">👍 {{item.likes}}</view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">发表评论</view>
+    <input id="feed-comment" class="field" focus="{{commentFocus}}" type="text" placeholder="说点什么" value="{{comment}}" bindinput="onComment" confirm-type="send" bindconfirm="onSend" />
+    <view class="btn" bindtap="onSend">发送</view>
+  </view>
+</view>

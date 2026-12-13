@@ -1,0 +1,5 @@
+App({
+  globalData: {
+    __compatChecks: {}
+  }
+});

@@ -1,0 +1,14 @@
+{
+  "appid": "touristappid",
+  "projectname": "compat-stub-3225",
+  "compileType": "miniprogram",
+  "libVersion": "3.18.1",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": false
+  },
+  "condition": {}
+}

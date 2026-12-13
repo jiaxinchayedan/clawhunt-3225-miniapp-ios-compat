@@ -1,0 +1,4 @@
+.res-item { padding: 16rpx 0; border-bottom: 2rpx solid #f0f1f4; }
+.res-name { font-size: 28rpx; font-weight: 600; }
+.res-desc { font-size: 24rpx; color: #4a4f57; margin-top: 6rpx; }
+.tag.on { background: #0a59f7; color: #fff; }

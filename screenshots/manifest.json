@@ -1,0 +1,861 @@
+{
+  "schema": "clawhunt-compat-manifest/1",
+  "generated_at": "2026-12-13 13:59:18",
+  "note": "status=collected 表示文件真实存在；status=missing 表示未产出并附原因。截图尺寸为 CSS 像素。",
+  "baseline": [
+    {
+      "file": "se-home-整页.png",
+      "label": "se",
+      "page": "首页",
+      "slug": "home",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 375,
+      "height": 667,
+      "window": [
+        375,
+        554
+      ],
+      "screen": [
+        375,
+        667
+      ]
+    },
+    {
+      "file": "se-resources-整页.png",
+      "label": "se",
+      "page": "资源大厅",
+      "slug": "resources",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 375,
+      "height": 667,
+      "window": [
+        375,
+        554
+      ],
+      "screen": [
+        375,
+        667
+      ]
+    },
+    {
+      "file": "se-map-整页.png",
+      "label": "se",
+      "page": "资源地图",
+      "slug": "map",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 375,
+      "height": 667,
+      "window": [
+        375,
+        603
+      ],
+      "screen": [
+        375,
+        667
+      ]
+    },
+    {
+      "file": "se-publish-整页.png",
+      "label": "se",
+      "page": "发布供需",
+      "slug": "publish",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 375,
+      "height": 667,
+      "window": [
+        375,
+        603
+      ],
+      "screen": [
+        375,
+        667
+      ]
+    },
+    {
+      "file": "se-events-整页.png",
+      "label": "se",
+      "page": "活动瀑布流",
+      "slug": "events",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 375,
+      "height": 667,
+      "window": [
+        375,
+        603
+      ],
+      "screen": [
+        375,
+        667
+      ]
+    },
+    {
+      "file": "se-event-detail-整页.png",
+      "label": "se",
+      "page": "活动详情与报名",
+      "slug": "event-detail",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 375,
+      "height": 667,
+      "window": [
+        375,
+        603
+      ],
+      "screen": [
+        375,
+        667
+      ]
+    },
+    {
+      "file": "se-ticket-整页.png",
+      "label": "se",
+      "page": "电子票",
+      "slug": "ticket",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 375,
+      "height": 667,
+      "window": [
+        375,
+        603
+      ],
+      "screen": [
+        375,
+        667
+      ]
+    },
+    {
+      "file": "se-feed-整页.png",
+      "label": "se",
+      "page": "会员动态",
+      "slug": "feed",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 375,
+      "height": 667,
+      "window": [
+        375,
+        603
+      ],
+      "screen": [
+        375,
+        667
+      ]
+    },
+    {
+      "file": "se-academy-整页.png",
+      "label": "se",
+      "page": "学院",
+      "slug": "academy",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 375,
+      "height": 667,
+      "window": [
+        375,
+        603
+      ],
+      "screen": [
+        375,
+        667
+      ]
+    },
+    {
+      "file": "se-mine-整页.png",
+      "label": "se",
+      "page": "我的",
+      "slug": "mine",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 375,
+      "height": 667,
+      "window": [
+        375,
+        554
+      ],
+      "screen": [
+        375,
+        667
+      ]
+    },
+    {
+      "file": "se-verify-整页.png",
+      "label": "se",
+      "page": "认证",
+      "slug": "verify",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 375,
+      "height": 667,
+      "window": [
+        375,
+        603
+      ],
+      "screen": [
+        375,
+        667
+      ]
+    },
+    {
+      "file": "se-steward-整页.png",
+      "label": "se",
+      "page": "管家对话",
+      "slug": "steward",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 375,
+      "height": 667,
+      "window": [
+        375,
+        603
+      ],
+      "screen": [
+        375,
+        667
+      ]
+    },
+    {
+      "file": "13-home-整页.png",
+      "label": "13",
+      "page": "首页",
+      "slug": "home",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 390,
+      "height": 844,
+      "window": [
+        390,
+        671
+      ],
+      "screen": [
+        390,
+        844
+      ]
+    },
+    {
+      "file": "13-resources-整页.png",
+      "label": "13",
+      "page": "资源大厅",
+      "slug": "resources",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 390,
+      "height": 844,
+      "window": [
+        390,
+        671
+      ],
+      "screen": [
+        390,
+        844
+      ]
+    },
+    {
+      "file": "13-map-整页.png",
+      "label": "13",
+      "page": "资源地图",
+      "slug": "map",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 390,
+      "height": 844,
+      "window": [
+        390,
+        753
+      ],
+      "screen": [
+        390,
+        844
+      ]
+    },
+    {
+      "file": "13-publish-整页.png",
+      "label": "13",
+      "page": "发布供需",
+      "slug": "publish",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 390,
+      "height": 844,
+      "window": [
+        390,
+        753
+      ],
+      "screen": [
+        390,
+        844
+      ]
+    },
+    {
+      "file": "13-events-整页.png",
+      "label": "13",
+      "page": "活动瀑布流",
+      "slug": "events",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 390,
+      "height": 844,
+      "window": [
+        390,
+        753
+      ],
+      "screen": [
+        390,
+        844
+      ]
+    },
+    {
+      "file": "13-event-detail-整页.png",
+      "label": "13",
+      "page": "活动详情与报名",
+      "slug": "event-detail",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 390,
+      "height": 844,
+      "window": [
+        390,
+        753
+      ],
+      "screen": [
+        390,
+        844
+      ]
+    },
+    {
+      "file": "13-ticket-整页.png",
+      "label": "13",
+      "page": "电子票",
+      "slug": "ticket",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 390,
+      "height": 844,
+      "window": [
+        390,
+        753
+      ],
+      "screen": [
+        390,
+        844
+      ]
+    },
+    {
+      "file": "13-feed-整页.png",
+      "label": "13",
+      "page": "会员动态",
+      "slug": "feed",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 390,
+      "height": 844,
+      "window": [
+        390,
+        753
+      ],
+      "screen": [
+        390,
+        844
+      ]
+    },
+    {
+      "file": "13-academy-整页.png",
+      "label": "13",
+      "page": "学院",
+      "slug": "academy",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 390,
+      "height": 844,
+      "window": [
+        390,
+        753
+      ],
+      "screen": [
+        390,
+        844
+      ]
+    },
+    {
+      "file": "13-mine-整页.png",
+      "label": "13",
+      "page": "我的",
+      "slug": "mine",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 390,
+      "height": 844,
+      "window": [
+        390,
+        671
+      ],
+      "screen": [
+        390,
+        844
+      ]
+    },
+    {
+      "file": "13-verify-整页.png",
+      "label": "13",
+      "page": "认证",
+      "slug": "verify",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 390,
+      "height": 844,
+      "window": [
+        390,
+        753
+      ],
+      "screen": [
+        390,
+        844
+      ]
+    },
+    {
+      "file": "13-steward-整页.png",
+      "label": "13",
+      "page": "管家对话",
+      "slug": "steward",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 390,
+      "height": 844,
+      "window": [
+        390,
+        753
+      ],
+      "screen": [
+        390,
+        844
+      ]
+    },
+    {
+      "file": "15pm-home-整页.png",
+      "label": "15pm",
+      "page": "首页",
+      "slug": "home",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 410,
+      "height": 888,
+      "window": [
+        430,
+        752
+      ],
+      "screen": [
+        430,
+        932
+      ],
+      "scale": 0.9535,
+      "scale_note": "模拟器自动缩放：截图 410x888，屏幕 430x932（比例 0.953），非 100% 原尺寸"
+    },
+    {
+      "file": "15pm-resources-整页.png",
+      "label": "15pm",
+      "page": "资源大厅",
+      "slug": "resources",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 410,
+      "height": 888,
+      "window": [
+        430,
+        752
+      ],
+      "screen": [
+        430,
+        932
+      ],
+      "scale": 0.9535,
+      "scale_note": "模拟器自动缩放：截图 410x888，屏幕 430x932（比例 0.953），非 100% 原尺寸"
+    },
+    {
+      "file": "15pm-map-整页.png",
+      "label": "15pm",
+      "page": "资源地图",
+      "slug": "map",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 410,
+      "height": 888,
+      "window": [
+        430,
+        834
+      ],
+      "screen": [
+        430,
+        932
+      ],
+      "scale": 0.9535,
+      "scale_note": "模拟器自动缩放：截图 410x888，屏幕 430x932（比例 0.953），非 100% 原尺寸"
+    },
+    {
+      "file": "15pm-publish-整页.png",
+      "label": "15pm",
+      "page": "发布供需",
+      "slug": "publish",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 410,
+      "height": 888,
+      "window": [
+        430,
+        834
+      ],
+      "screen": [
+        430,
+        932
+      ],
+      "scale": 0.9535,
+      "scale_note": "模拟器自动缩放：截图 410x888，屏幕 430x932（比例 0.953），非 100% 原尺寸"
+    },
+    {
+      "file": "15pm-events-整页.png",
+      "label": "15pm",
+      "page": "活动瀑布流",
+      "slug": "events",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 410,
+      "height": 888,
+      "window": [
+        430,
+        834
+      ],
+      "screen": [
+        430,
+        932
+      ],
+      "scale": 0.9535,
+      "scale_note": "模拟器自动缩放：截图 410x888，屏幕 430x932（比例 0.953），非 100% 原尺寸"
+    },
+    {
+      "file": "15pm-event-detail-整页.png",
+      "label": "15pm",
+      "page": "活动详情与报名",
+      "slug": "event-detail",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 410,
+      "height": 888,
+      "window": [
+        430,
+        834
+      ],
+      "screen": [
+        430,
+        932
+      ],
+      "scale": 0.9535,
+      "scale_note": "模拟器自动缩放：截图 410x888，屏幕 430x932（比例 0.953），非 100% 原尺寸"
+    },
+    {
+      "file": "15pm-ticket-整页.png",
+      "label": "15pm",
+      "page": "电子票",
+      "slug": "ticket",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 410,
+      "height": 888,
+      "window": [
+        430,
+        834
+      ],
+      "screen": [
+        430,
+        932
+      ],
+      "scale": 0.9535,
+      "scale_note": "模拟器自动缩放：截图 410x888，屏幕 430x932（比例 0.953），非 100% 原尺寸"
+    },
+    {
+      "file": "15pm-feed-整页.png",
+      "label": "15pm",
+      "page": "会员动态",
+      "slug": "feed",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 410,
+      "height": 888,
+      "window": [
+        430,
+        834
+      ],
+      "screen": [
+        430,
+        932
+      ],
+      "scale": 0.9535,
+      "scale_note": "模拟器自动缩放：截图 410x888，屏幕 430x932（比例 0.953），非 100% 原尺寸"
+    },
+    {
+      "file": "15pm-academy-整页.png",
+      "label": "15pm",
+      "page": "学院",
+      "slug": "academy",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 410,
+      "height": 888,
+      "window": [
+        430,
+        834
+      ],
+      "screen": [
+        430,
+        932
+      ],
+      "scale": 0.9535,
+      "scale_note": "模拟器自动缩放：截图 410x888，屏幕 430x932（比例 0.953），非 100% 原尺寸"
+    },
+    {
+      "file": "15pm-mine-整页.png",
+      "label": "15pm",
+      "page": "我的",
+      "slug": "mine",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 410,
+      "height": 888,
+      "window": [
+        430,
+        752
+      ],
+      "screen": [
+        430,
+        932
+      ],
+      "scale": 0.9535,
+      "scale_note": "模拟器自动缩放：截图 410x888，屏幕 430x932（比例 0.953），非 100% 原尺寸"
+    },
+    {
+      "file": "15pm-verify-整页.png",
+      "label": "15pm",
+      "page": "认证",
+      "slug": "verify",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 410,
+      "height": 888,
+      "window": [
+        430,
+        834
+      ],
+      "screen": [
+        430,
+        932
+      ],
+      "scale": 0.9535,
+      "scale_note": "模拟器自动缩放：截图 410x888，屏幕 430x932（比例 0.953），非 100% 原尺寸"
+    },
+    {
+      "file": "15pm-steward-整页.png",
+      "label": "15pm",
+      "page": "管家对话",
+      "slug": "steward",
+      "kind": "整页",
+      "status": "collected",
+      "reason": "",
+      "width": 410,
+      "height": 888,
+      "window": [
+        430,
+        834
+      ],
+      "screen": [
+        430,
+        932
+      ],
+      "scale": 0.9535,
+      "scale_note": "模拟器自动缩放：截图 410x888，屏幕 430x932（比例 0.953），非 100% 原尺寸"
+    }
+  ],
+  "problem": [
+    {
+      "file": "se-event-detail-整页.png",
+      "label": "se",
+      "page": "活动详情与报名",
+      "slug": "event-detail",
+      "check": "keyboard",
+      "check_name": "键盘遮挡",
+      "kind": "问题（复用整页截图）",
+      "status": "collected",
+      "reason": "",
+      "width": null,
+      "height": null,
+      "window": [
+        375,
+        603
+      ],
+      "issue_id": "IOS-001"
+    },
+    {
+      "file": "se-feed-整页.png",
+      "label": "se",
+      "page": "会员动态",
+      "slug": "feed",
+      "check": "keyboard",
+      "check_name": "键盘遮挡",
+      "kind": "问题（复用整页截图）",
+      "status": "collected",
+      "reason": "",
+      "width": null,
+      "height": null,
+      "window": [
+        375,
+        603
+      ],
+      "issue_id": "IOS-002"
+    },
+    {
+      "file": "se-verify-整页.png",
+      "label": "se",
+      "page": "认证",
+      "slug": "verify",
+      "check": "keyboard",
+      "check_name": "键盘遮挡",
+      "kind": "问题（复用整页截图）",
+      "status": "collected",
+      "reason": "",
+      "width": null,
+      "height": null,
+      "window": [
+        375,
+        603
+      ],
+      "issue_id": "IOS-003"
+    },
+    {
+      "file": "se-steward-整页.png",
+      "label": "se",
+      "page": "管家对话",
+      "slug": "steward",
+      "check": "keyboard",
+      "check_name": "键盘遮挡",
+      "kind": "问题（复用整页截图）",
+      "status": "collected",
+      "reason": "",
+      "width": null,
+      "height": null,
+      "window": [
+        375,
+        603
+      ],
+      "issue_id": "IOS-004"
+    },
+    {
+      "file": "13-feed-整页.png",
+      "label": "13",
+      "page": "会员动态",
+      "slug": "feed",
+      "check": "keyboard",
+      "check_name": "键盘遮挡",
+      "kind": "问题（复用整页截图）",
+      "status": "collected",
+      "reason": "",
+      "width": null,
+      "height": null,
+      "window": [
+        390,
+        753
+      ],
+      "issue_id": "IOS-005"
+    },
+    {
+      "file": "13-steward-整页.png",
+      "label": "13",
+      "page": "管家对话",
+      "slug": "steward",
+      "check": "keyboard",
+      "check_name": "键盘遮挡",
+      "kind": "问题（复用整页截图）",
+      "status": "collected",
+      "reason": "",
+      "width": null,
+      "height": null,
+      "window": [
+        390,
+        753
+      ],
+      "issue_id": "IOS-006"
+    },
+    {
+      "file": "15pm-feed-整页.png",
+      "label": "15pm",
+      "page": "会员动态",
+      "slug": "feed",
+      "check": "keyboard",
+      "check_name": "键盘遮挡",
+      "kind": "问题（复用整页截图）",
+      "status": "collected",
+      "reason": "",
+      "width": null,
+      "height": null,
+      "window": [
+        430,
+        834
+      ],
+      "issue_id": "IOS-007"
+    },
+    {
+      "file": "15pm-steward-整页.png",
+      "label": "15pm",
+      "page": "管家对话",
+      "slug": "steward",
+      "check": "keyboard",
+      "check_name": "键盘遮挡",
+      "kind": "问题（复用整页截图）",
+      "status": "collected",
+      "reason": "",
+      "width": null,
+      "height": null,
+      "window": [
+        430,
+        834
+      ],
+      "issue_id": "IOS-008"
+    }
+  ]
+}

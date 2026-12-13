@@ -1,0 +1,7 @@
+.chat { display: flex; flex-direction: column; }
+.msg-list { padding: 24rpx; box-sizing: border-box; }
+.msg { margin-bottom: 24rpx; }
+.msg.self { text-align: right; }
+.bubble { display: inline-block; max-width: 70%; padding: 16rpx 24rpx; border-radius: 16rpx; background: #ffffff; font-size: 28rpx; line-height: 1.5; }
+.msg.self .bubble { background: #0a59f7; color: #fff; }
+.composer { margin: 0 24rpx 24rpx; }

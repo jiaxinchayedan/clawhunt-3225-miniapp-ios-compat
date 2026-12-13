@@ -1,0 +1,15 @@
+<view class="page" data-page="{{slug}}">
+  <view class="hd">{{page}}</view>
+  <view class="tip">兼容检查桩页面 · 全部为虚构测试数据</view>
+  <block wx:if="{{hasInput}}">
+    <input class="ipt" placeholder="测试输入框（虚构数据）" />
+  </block>
+  <block wx:if="{{hasMap}}">
+    <map class="map" latitude="31.2304" longitude="121.4737" scale="14"></map>
+  </block>
+  <view class="list">
+    <view class="item" wx:for="{{items}}" wx:key="*this">{{item}}</view>
+  </view>
+  <view class="bar">底部固定栏</view>
+  <view class="focus" wx:if="{{focusCheck}}">问题态：{{focusCheck}}</view>
+</view>

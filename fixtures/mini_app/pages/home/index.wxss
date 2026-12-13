@@ -1,0 +1,11 @@
+.banner { background: linear-gradient(135deg, #2f6bff, #5b8cff); color: #fff; }
+.banner-title { font-size: 44rpx; font-weight: 700; }
+.banner-sub { font-size: 24rpx; opacity: 0.9; margin-top: 8rpx; }
+.entry-grid { display: flex; flex-wrap: wrap; }
+.entry { width: 25%; text-align: center; padding: 16rpx 0; }
+.entry-icon { font-size: 44rpx; }
+.entry-name { font-size: 24rpx; margin-top: 8rpx; }
+.res-item { padding: 16rpx 0; border-bottom: 2rpx solid #f0f1f4; }
+.res-name { font-size: 28rpx; font-weight: 600; }
+.res-desc { font-size: 24rpx; color: #4a4f57; margin-top: 6rpx; }
+.fps-canvas { width: 40rpx; height: 40rpx; margin: 12rpx 0; background: #eef3ff; }

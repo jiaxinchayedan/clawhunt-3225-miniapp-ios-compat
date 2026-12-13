@@ -1,0 +1,4 @@
+.map-wrap { padding: 24rpx; }
+.map { width: 100%; height: 480rpx; border-radius: 16rpx; overflow: hidden; background: #dfe6ee; }
+.res-item { padding: 16rpx 0; border-bottom: 2rpx solid #f0f1f4; }
+.res-name { font-size: 28rpx; font-weight: 600; }

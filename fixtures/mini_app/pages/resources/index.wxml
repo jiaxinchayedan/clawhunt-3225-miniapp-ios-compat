@@ -1,0 +1,26 @@
+<view class="page-root" data-page="资源大厅" data-page-slug="resources">
+  <view class="card">
+    <view class="card-title">搜索资源</view>
+    <input id="res-search" class="field" focus="{{searchFocus}}" type="text" placeholder="输入关键词，例如：法务" value="{{keyword}}" bindinput="onKeyword" confirm-type="search" />
+    <view class="row" style="margin-top:16rpx;">
+      <view class="tag {{activeType === item ? 'on' : ''}}" wx:for="{{types}}" wx:key="*this" data-type="{{item}}" bindtap="onType">{{item}}</view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">资源列表（{{list.length}}）</view>
+    <view class="res-item" wx:for="{{list}}" wx:key="id" data-id="{{item.id}}" bindtap="goDetail">
+      <view class="res-name">{{item.name}}</view>
+      <view class="muted">{{item.type}} · {{item.city}} · {{item.price}}</view>
+      <view class="res-desc">{{item.desc}}</view>
+    </view>
+    <view class="muted" wx:if="{{list.length === 0}}">没有匹配的资源</view>
+  </view>
+
+  <view class="card">
+    <view class="row">
+      <view class="btn" bindtap="goPublish">发布供需</view>
+      <view class="btn ghost" bindtap="goMap">在地图上看</view>
+    </view>
+  </view>
+</view>

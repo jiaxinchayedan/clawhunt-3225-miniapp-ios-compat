@@ -1,0 +1,225 @@
+{
+  "schema": "clawhunt-compat-mock/1",
+  "order_id": 3225,
+  "platform": "ios",
+  "device_label": "15pm",
+  "ws": "ws://127.0.0.1:9420",
+  "started_at": "2026-12-13T05:47:07.704Z",
+  "finished_at": "2026-12-13T05:48:00.079Z",
+  "simulated_keyboard_height": 300,
+  "mocks": {
+    "scanCode": {
+      "result": "CHK-DEMO-0001",
+      "scanType": "QR_CODE",
+      "rawData": "CHK-DEMO-0001",
+      "errMsg": "scanCode:ok"
+    },
+    "requestSubscribeMessage": {
+      "accept": {
+        "MOCK_TMPL_0000000000000000": "accept",
+        "errMsg": "requestSubscribeMessage:ok"
+      },
+      "reject": {
+        "MOCK_TMPL_0000000000000000": "reject",
+        "errMsg": "requestSubscribeMessage:ok"
+      },
+      "ban": {
+        "MOCK_TMPL_0000000000000000": "ban",
+        "errMsg": "requestSubscribeMessage:ok"
+      }
+    },
+    "chooseMedia": {
+      "tempFiles": [
+        {
+          "tempFilePath": "/assets/share-event.png",
+          "size": 12345
+        }
+      ],
+      "tempFilePaths": [
+        "/assets/share-event.png"
+      ],
+      "type": "image",
+      "count": 1,
+      "errMsg": "chooseMedia:ok"
+    }
+  },
+  "pages": {
+    "home": {
+      "keyboard": {
+        "result": "na",
+        "detail": "本页没有输入框，键盘遮挡检查不适用",
+        "input_rect": null,
+        "has_input": false
+      }
+    },
+    "resources": {
+      "keyboard": {
+        "result": "pass",
+        "detail": "【模拟键盘高度，未实测真实键盘】键盘高度=300，可视区底边=452，输入框 bottom=97，未被遮挡（键盘高度为模拟值，非 wx.onKeyboardHeightChange 实测）",
+        "input_rect": {
+          "top": 56,
+          "bottom": 97,
+          "left": 26,
+          "right": 404,
+          "width": 378,
+          "height": 41
+        },
+        "has_input": true,
+        "keyboard_height": 300,
+        "focused": true,
+        "simulated": true
+      }
+    },
+    "publish": {
+      "keyboard": {
+        "result": "pass",
+        "detail": "【模拟键盘高度，未实测真实键盘】键盘高度=300，可视区底边=534，输入框 bottom=273，未被遮挡（键盘高度为模拟值，非 wx.onKeyboardHeightChange 实测）",
+        "input_rect": {
+          "top": 233,
+          "bottom": 273,
+          "left": 26,
+          "right": 404,
+          "width": 378,
+          "height": 40
+        },
+        "has_input": true,
+        "keyboard_height": 300,
+        "focused": true,
+        "simulated": true
+      }
+    },
+    "event-detail": {
+      "keyboard": {
+        "result": "pass",
+        "detail": "【模拟键盘高度，未实测真实键盘】键盘高度=300，可视区底边=534，输入框 bottom=404，未被遮挡（键盘高度为模拟值，非 wx.onKeyboardHeightChange 实测）",
+        "input_rect": {
+          "top": 363,
+          "bottom": 404,
+          "left": 26,
+          "right": 404,
+          "width": 378,
+          "height": 41
+        },
+        "has_input": true,
+        "keyboard_height": 300,
+        "focused": true,
+        "simulated": true
+      },
+      "subscribe_msg": {
+        "result": "pass",
+        "detail": "wx.requestSubscribeMessage 返回 {\"MOCK_TMPL_0000000000000000\":\"accept\",\"errMsg\":\"requestSubscribeMessage:ok\"}（模板 ID 取自页面常量 SUBSCRIBE_TMPL_ID=MOCK_TMPL_0000000000000000），授权弹窗可正常唤起",
+        "subscribe_result": {
+          "MOCK_TMPL_0000000000000000": "accept",
+          "errMsg": "requestSubscribeMessage:ok"
+        }
+      },
+      "subscribe_variants": {
+        "accept": {
+          "result": "pass",
+          "detail": "wx.requestSubscribeMessage 返回 {\"MOCK_TMPL_0000000000000000\":\"accept\",\"errMsg\":\"requestSubscribeMessage:ok\"}（模板 ID 取自页面常量 SUBSCRIBE_TMPL_ID=MOCK_TMPL_0000000000000000），授权弹窗可正常唤起",
+          "subscribe_result": {
+            "MOCK_TMPL_0000000000000000": "accept",
+            "errMsg": "requestSubscribeMessage:ok"
+          }
+        },
+        "reject": {
+          "result": "pass",
+          "detail": "wx.requestSubscribeMessage 返回 {\"MOCK_TMPL_0000000000000000\":\"reject\",\"errMsg\":\"requestSubscribeMessage:ok\"}（模板 ID 取自页面常量 SUBSCRIBE_TMPL_ID=MOCK_TMPL_0000000000000000），授权弹窗可正常唤起",
+          "subscribe_result": {
+            "MOCK_TMPL_0000000000000000": "reject",
+            "errMsg": "requestSubscribeMessage:ok"
+          }
+        },
+        "ban": {
+          "result": "pass",
+          "detail": "wx.requestSubscribeMessage 返回 {\"MOCK_TMPL_0000000000000000\":\"ban\",\"errMsg\":\"requestSubscribeMessage:ok\"}（模板 ID 取自页面常量 SUBSCRIBE_TMPL_ID=MOCK_TMPL_0000000000000000），授权弹窗可正常唤起",
+          "subscribe_result": {
+            "MOCK_TMPL_0000000000000000": "ban",
+            "errMsg": "requestSubscribeMessage:ok"
+          }
+        }
+      }
+    },
+    "feed": {
+      "keyboard": {
+        "result": "fail",
+        "detail": "【模拟键盘高度，未实测真实键盘】键盘高度=300，可视区底边=534，输入框 bottom=680，输入框被键盘遮挡",
+        "input_rect": {
+          "top": 639,
+          "bottom": 680,
+          "left": 26,
+          "right": 404,
+          "width": 378,
+          "height": 41
+        },
+        "has_input": true,
+        "keyboard_height": 300,
+        "focused": true,
+        "simulated": true
+      }
+    },
+    "verify": {
+      "keyboard": {
+        "result": "pass",
+        "detail": "【模拟键盘高度，未实测真实键盘】键盘高度=300，可视区底边=534，输入框 bottom=396，未被遮挡（键盘高度为模拟值，非 wx.onKeyboardHeightChange 实测）",
+        "input_rect": {
+          "top": 305,
+          "bottom": 396,
+          "left": 26,
+          "right": 404,
+          "width": 378,
+          "height": 91
+        },
+        "has_input": true,
+        "keyboard_height": 300,
+        "focused": true,
+        "simulated": true
+      },
+      "image_upload": {
+        "result": "pass",
+        "detail": "【mock chooseMedia + 真实 wx.compressImage】选图由 mock 返回工程内图片 /assets/share-event.png，压缩成功；原大小 12345 字节，压缩产物 http://tmp/rG0E5bAMdNk714081212562ae36d0470d6ffc667b749.jpg",
+        "record": {
+          "ok": true,
+          "size": 12345,
+          "compressed": "http://tmp/rG0E5bAMdNk714081212562ae36d0470d6ffc667b749.jpg"
+        }
+      }
+    },
+    "steward": {
+      "keyboard": {
+        "result": "fail",
+        "detail": "【模拟键盘高度，未实测真实键盘】键盘高度=300，可视区底边=534，输入框 bottom=554，输入框被键盘遮挡",
+        "input_rect": {
+          "top": 513,
+          "bottom": 554,
+          "left": 26,
+          "right": 404,
+          "width": 378,
+          "height": 41
+        },
+        "has_input": true,
+        "keyboard_height": 300,
+        "focused": true,
+        "simulated": true
+      }
+    },
+    "ticket": {
+      "scan_code": {
+        "result": "pass",
+        "detail": "wx.scanCode 成功，rawData=CHK-DEMO-0001，签到状态已写入页面 data.scanResult",
+        "raw_data": "CHK-DEMO-0001"
+      }
+    }
+  },
+  "systemInfo": {
+    "model": "iPhone 14/15 Pro Max",
+    "system": "iOS 10.0.1",
+    "version": "8.0.5",
+    "SDKVersion": "3.5.8",
+    "screenWidth": 430,
+    "screenHeight": 932,
+    "pixelRatio": 3,
+    "windowWidth": 430,
+    "windowHeight": 752
+  }
+}

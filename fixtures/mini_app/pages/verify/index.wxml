@@ -1,0 +1,24 @@
+<view class="page-root" data-page="认证" data-page-slug="verify">
+  <view class="card">
+    <view class="card-title">企业认证</view>
+    <view class="label">企业名称</view>
+    <input id="vf-company" class="field" type="text" placeholder="虚构企业名称" value="{{company}}" bindinput="onCompany" />
+    <view class="label">统一社会信用代码（虚构）</view>
+    <input id="vf-code" class="field" type="text" placeholder="18 位代码" value="{{creditCode}}" bindinput="onCode" maxlength="18" />
+    <view class="label">联系人</view>
+    <input id="vf-contact" class="field" type="text" placeholder="联系人姓名（虚构）" value="{{contact}}" bindinput="onContact" />
+    <view class="label">补充说明</view>
+    <textarea id="vf-note" class="field textarea" focus="{{noteFocus}}" placeholder="认证用途说明" value="{{note}}" bindinput="onNote" />
+    <view class="row" style="margin-top:24rpx;">
+      <view class="btn" bindtap="onSubmit">提交认证</view>
+      <view class="btn ghost" bindtap="onUpload">上传执照（选图+压缩）</view>
+    </view>
+    <view class="muted" wx:if="{{submitText}}">{{submitText}}</view>
+    <view class="muted" wx:if="{{uploadText}}">{{uploadText}}</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">键盘状态</view>
+    <view class="muted">wx.onKeyboardHeightChange 上报高度：{{keyboardHeight}}px</view>
+  </view>
+</view>

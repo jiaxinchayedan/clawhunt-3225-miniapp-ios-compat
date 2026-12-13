@@ -1,0 +1,4 @@
+.tag.on { background: #0a59f7; color: #fff; }
+.course { display: flex; align-items: center; padding: 16rpx 0; border-bottom: 2rpx solid #f0f1f4; }
+.course-cover { width: 96rpx; height: 72rpx; border-radius: 12rpx; background: #eef3ff; text-align: center; line-height: 72rpx; margin-right: 20rpx; }
+.course-title { font-size: 28rpx; font-weight: 600; }

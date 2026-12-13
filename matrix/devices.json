@@ -1,0 +1,134 @@
+{
+  "schema": "clawhunt-compat-devices/1",
+  "order_id": 3225,
+  "status": "待客户确认",
+  "note": "nominal 字段为公开规格标称值（计划机型，非实测）；measured 字段由 harness/generate.py 从 mp.systemInfo() 写入，未采集的机型 measured 为 null 并附原因。",
+  "devices": [
+    {
+      "label": "se",
+      "name": "iPhone SE（第 3 代）",
+      "vendor": "apple",
+      "low_end": false,
+      "nominal": {
+        "logical": "375x667",
+        "scale": 2,
+        "physical": "750x1334",
+        "safe_area_insets": {
+          "top": 20,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "min_touch_px": 88
+      },
+      "measured": {
+        "model": "iPhone SE (3rd gen) 自定义",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "iOS 10.0.1",
+        "wechat_version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 2,
+        "windowWidth": 375,
+        "windowHeight": 603,
+        "screenWidth": 375,
+        "screenHeight": 667,
+        "safeArea": {
+          "top": 20,
+          "left": 0,
+          "right": 375,
+          "bottom": 667,
+          "width": 375,
+          "height": 647
+        },
+        "collected_at": "2026-12-13T04:46:09.124Z",
+        "source": "mp.systemInfo()（微信开发者工具模拟器，非真机）"
+      },
+      "measured_reason": ""
+    },
+    {
+      "label": "13",
+      "name": "iPhone 13",
+      "vendor": "apple",
+      "low_end": false,
+      "nominal": {
+        "logical": "390x844",
+        "scale": 3,
+        "physical": "1170x2532",
+        "safe_area_insets": {
+          "top": 47,
+          "bottom": 34,
+          "left": 0,
+          "right": 0
+        },
+        "min_touch_px": 132
+      },
+      "measured": {
+        "model": "iPhone 12/13 (Pro)",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "iOS 10.0.1",
+        "wechat_version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 3,
+        "windowWidth": 390,
+        "windowHeight": 671,
+        "screenWidth": 390,
+        "screenHeight": 844,
+        "safeArea": {
+          "top": 47,
+          "left": 0,
+          "right": 390,
+          "bottom": 810,
+          "width": 390,
+          "height": 763
+        },
+        "collected_at": "2026-12-13T05:03:24.988Z",
+        "source": "mp.systemInfo()（微信开发者工具模拟器，非真机）"
+      },
+      "measured_reason": ""
+    },
+    {
+      "label": "15pm",
+      "name": "iPhone 15 Pro Max",
+      "vendor": "apple",
+      "low_end": false,
+      "nominal": {
+        "logical": "430x932",
+        "scale": 3,
+        "physical": "1290x2796",
+        "safe_area_insets": {
+          "top": 59,
+          "bottom": 34,
+          "left": 0,
+          "right": 0
+        },
+        "min_touch_px": 132
+      },
+      "measured": {
+        "model": "iPhone 14/15 Pro Max",
+        "brand": "devtools",
+        "platform": "devtools",
+        "system": "iOS 10.0.1",
+        "wechat_version": "8.0.5",
+        "SDKVersion": "3.5.8",
+        "pixelRatio": 3,
+        "windowWidth": 430,
+        "windowHeight": 752,
+        "screenWidth": 430,
+        "screenHeight": 932,
+        "safeArea": {
+          "top": 54,
+          "left": 0,
+          "right": 430,
+          "bottom": 898,
+          "width": 430,
+          "height": 844
+        },
+        "collected_at": "2026-12-13T05:11:20.911Z",
+        "source": "mp.systemInfo()（微信开发者工具模拟器，非真机）"
+      },
+      "measured_reason": ""
+    }
+  ]
+}

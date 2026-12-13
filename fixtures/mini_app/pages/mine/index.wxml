@@ -1,0 +1,28 @@
+<view class="page-root" data-page="我的" data-page-slug="mine">
+  <view class="card profile">
+    <view class="avatar">会</view>
+    <view>
+      <view class="profile-name">{{nickname || '未设置昵称'}}</view>
+      <view class="muted">{{company}} · {{verified ? '已认证' : '未认证'}}</view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">资料</view>
+    <view class="label">昵称</view>
+    <input id="mine-nick" class="field" focus="{{nickFocus}}" type="text" placeholder="输入昵称（虚构）" value="{{nickname}}" bindinput="onNickname" />
+    <view class="label">企业</view>
+    <input id="mine-company" class="field" type="text" placeholder="输入企业名称（虚构）" value="{{company}}" bindinput="onCompany" />
+  </view>
+
+  <view class="card">
+    <view class="card-title">入口</view>
+    <view class="row">
+      <view class="btn ghost" data-path="/pages/verify/index" bindtap="go">认证</view>
+      <view class="btn ghost" data-path="/pages/ticket/index" bindtap="go">电子票</view>
+      <view class="btn ghost" data-path="/pages/steward/index" bindtap="go">管家对话</view>
+      <view class="btn ghost" data-path="/pages/feed/index" bindtap="go">会员动态</view>
+      <view class="btn ghost" data-path="/pages/academy/index" bindtap="go">学院</view>
+    </view>
+  </view>
+</view>

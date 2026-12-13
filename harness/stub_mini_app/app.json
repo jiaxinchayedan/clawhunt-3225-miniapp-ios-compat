@@ -1,0 +1,25 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/resources/index",
+    "pages/map/index",
+    "pages/publish/index",
+    "pages/events/index",
+    "pages/event-detail/index",
+    "pages/ticket/index",
+    "pages/feed/index",
+    "pages/academy/index",
+    "pages/mine/index",
+    "pages/verify/index",
+    "pages/steward/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "兼容检查桩",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "backgroundTextStyle": "dark",
+    "enablePullDownRefresh": true
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

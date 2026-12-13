@@ -1,0 +1,20 @@
+<view class="page-root" data-page="资源地图" data-page-slug="map">
+  <view class="map-wrap">
+    <map id="res-map" class="map" latitude="{{latitude}}" longitude="{{longitude}}" scale="{{mapScale}}" markers="{{markers}}" enable-zoom="true" enable-scroll="true" enable-rotate="false" show-location="false" bindregionchange="onRegionChange" bindtap="onMapTap"></map>
+  </view>
+
+  <view class="card">
+    <view class="card-title">附近资源</view>
+    <view class="muted">当前缩放 scale={{mapScale}}，手势回调 {{mapChangeCount}} 次</view>
+    <view class="row" style="margin-top:12rpx;">
+      <view class="btn ghost" bindtap="zoomIn">放大</view>
+      <view class="btn ghost" bindtap="zoomOut">缩小</view>
+      <view class="btn ghost" bindtap="resetCenter">回到中心</view>
+    </view>
+    <view class="divider"></view>
+    <view class="res-item" wx:for="{{markers}}" wx:key="id" data-id="{{item.id}}" bindtap="focusMarker">
+      <view class="res-name">{{item.title}}</view>
+      <view class="muted">{{item.callout}}</view>
+    </view>
+  </view>
+</view>
